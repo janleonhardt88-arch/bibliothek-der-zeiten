@@ -34,18 +34,25 @@ Freesound und Pixabay Sound Effects sind mögliche Quellen. Auch hier sind die L
 
 ## Bilder
 
-Alle Zeichnungen sind Originale aus dem Canvas „Spielmaterial – Bibliothek der Zeiten“ auf claude.ai. Der Quelltext liegt in `assets/quelle/`.
+Stand 2026-12-06: Alle Figuren, die drei Karten und das App-Icon sind gemalte Bilder im Bilderbuch-Stil, erzeugt mit Google Gemini (Bildgenerator in der Gemini-App). Eulalia stammt aus Antigravity, ebenfalls Gemini.
 
-| Datei in `assets/bilder/` | Herkunft |
-| --- | --- |
-| `karte-roemerlager.png` | Artboard „Karte Römerlager“ |
-| `karte-aegypten.png` | Artboard „Karte Ägypten“ |
-| `karte-burg.png` | Artboard „Karte Burg“ |
-| `handout-hieroglyphen.png` | Artboard „Handout Hieroglyphen“ |
-| `handout-roemische-zahlen.png` | Artboard „Handout Römische Zahlen“ |
-| `eulalia.png`, `kruemel.png`, `graefin-glitzer.png`, `kraehenbande.png` | Figurenkarten Blatt 1, je eine Zeichnung |
-| `gaius.png`, `trixi.png`, `kamel-karl.png`, `ritter-rostig.png` | Figurenkarten Blatt 2, je eine Zeichnung |
+| Datei in `assets/bilder/` | Inhalt | Größe |
+| --- | --- | --- |
+| `eulalia.png`, `kruemel.png`, `graefin-glitzer.png`, `kraehenbande.png` | Figuren für alle Abenteuer | 768 × 768 |
+| `gaius.png`, `trixi.png` | Abenteuer 1 | 768 × 768 |
+| `neferet.png`, `nilpferd.png`, `kamel-karl.png` | Abenteuer 2 | 768 × 768 |
+| `ritter-rostig.png` | Abenteuer 3 | 768 × 768 |
+| `clara.png`, `hai-hermann.png`, `anni.png`, `krake-kuno.png` | Abenteuer 4 | 768 × 768 |
+| `staubmaeuse.png` | Übungsabenteuer | 768 × 768 |
+| `karte-roemerlager.png`, `karte-aegypten.png`, `karte-burg.png` | Karten, Ortsnamen nachträglich eingesetzt | 1280 × 853 |
 
-Erledigt: Figuren und Karten liegen als `.svg` in `assets/bilder/`, die beiden Handouts als `.html`. Die App findet sie automatisch. Ein späteres PNG mit gleichem Namen hat Vorrang.
+Das App-Icon liegt in `app/icons/` (`icon-512.png`, `icon-192.png`).
 
-Für Neferet und das Nilpferd gibt es noch keine Zeichnung.
+Die App sucht zuerst das `.png` und nimmt sonst das `.svg` oder `.html` mit gleichem Namen. Die alten SVG-Zeichnungen bleiben als Ersatz liegen. Die Karten-SVGs schreibt `werkzeuge/druckvorlagen.js` weiterhin neu.
+
+Noch im alten Stil:
+
+- Die beiden Handouts (`handout-hieroglyphen.html`, `handout-roemische-zahlen.html`). Sie sind genaue Rätseltafeln und bleiben gezeichnet.
+- Die Druckvorlagen in `druck/`. Sie entstehen aus `assets/quelle/` und zeigen noch die alten Zeichnungen.
+
+Stilvorgabe für weitere Bilder: „Warm European children's picture-book illustration in soft gouache and watercolour on lightly textured cream paper, gentle warm-brown ink outlines, clean rounded shapes, expressive friendly eyes, humorous storybook atmosphere, muted warm-and-pastel palette, completely child-friendly and never scary. No text, letters, numbers, signatures or frames. The picture fades softly into the cream paper at the edges.“

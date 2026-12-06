@@ -86,7 +86,7 @@
       "abenteuer": [
         "a2-aegypten"
       ],
-      "bild": null,
+      "bild": "assets/bilder/neferet.png",
       "stimme": "Weinerlich am Anfang, dann begeistert.",
       "lernFakt": "Hieroglyphen sind Bilderschrift. Papier aus Papyrus."
     },
@@ -98,7 +98,7 @@
       "abenteuer": [
         "a2-aegypten"
       ],
-      "bild": null,
+      "bild": "assets/bilder/nilpferd.png",
       "stimme": "Riesiges Gähnen.",
       "lernFakt": "Nilpferde können nicht schwimmen. Sie laufen unter Wasser über den Grund."
     },
@@ -142,7 +142,7 @@
       "abenteuer": [
         "a0-uebung"
       ],
-      "bild": null,
+      "bild": "assets/bilder/staubmaeuse.png",
       "stimme": "Leises Fiepen und Rascheln.",
       "stufe": "Winzling",
       "herzen": 1,
@@ -159,7 +159,7 @@
       "abenteuer": [
         "a4-tiefsee"
       ],
-      "bild": null,
+      "bild": "assets/bilder/clara.png",
       "stimme": "Hoch, aufgeregt, redet sehr schnell.",
       "lernFakt": "Clownfische wohnen in Seeanemonen. Eine Schleimschicht schützt sie vor deren brennenden Fangarmen."
     },
@@ -171,7 +171,7 @@
       "abenteuer": [
         "a4-tiefsee"
       ],
-      "bild": null,
+      "bild": "assets/bilder/hai-hermann.png",
       "stimme": "Jammert, nuschelt mit der Flosse an der Backe.",
       "stufe": "Rabauke",
       "herzen": 3,
@@ -190,7 +190,7 @@
       "abenteuer": [
         "a4-tiefsee"
       ],
-      "bild": null,
+      "bild": "assets/bilder/anni.png",
       "stimme": "Ruhig, freundlich, ein bisschen verschlafen.",
       "lernFakt": "In der Tiefsee kommt kein Sonnenlicht an. Der Anglerfisch hat ein eigenes Leuchtorgan an der Stirn."
     },
@@ -202,7 +202,7 @@
       "abenteuer": [
         "a4-tiefsee"
       ],
-      "bild": null,
+      "bild": "assets/bilder/krake-kuno.png",
       "stimme": "Blubbernd, beleidigt, wird am Ende ganz leise.",
       "stufe": "Boss",
       "herzen": 6,
